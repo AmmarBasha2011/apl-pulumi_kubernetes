@@ -1,0 +1,18 @@
+{
+  "name": "pulumi_kubernetes",
+  "version": "1.0.0",
+  "title": "مكتبة pulumi_kubernetes للغة APL",
+  "description": "بولومي لكوبرنيتس. كلمات عربية للغة APL تلف حزمة pulumi_kubernetes.",
+  "entry": "pulumi_kubernetes_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pulumi-kubernetes"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pulumi_kubernetes"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pulumi_kubernetes"
+}
